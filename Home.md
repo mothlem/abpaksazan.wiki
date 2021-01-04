@@ -1,0 +1,14 @@
+[تصفیه آب صنعتی](http://bit.ly/38VjeQV)
+
+Iran, like other countries in the Middle East, is facing water scarcity problems that have been risen due to climate change and poor management of the sufficient available water resources through recent years. Drying lakes and rivers, declining groundwater resources, land subsidence, water contamination, water supply rationing and disruptions, forced migration, agricultural losses, salt, and sand storms, and ecosystem damages are the modern water-related issues of the nation which was once recognized as the pioneer of sustainable water management.
+![دستگاه تصفیه آب صنعتی](https://abpaksazan.com/wp-content/uploads/2020/11/19641196.jpg)
+Behta Water Solutions, a new startup in Sharif University of Technology accelerator (SETAK) and advanced technologies incubator (SATI), is addressing some of these issues by providing modern technologies to supply sustainable water resources for Iran freshwater demands. Technologies incorporated by Behta provide a framework to convert saline and seawater to freshwater with small energy costs and a footprint. These technologies use modular forward and reverse osmosis water desalination system and are optimized to draw minimum electrical energy and doesn’t require large capital costs to build.
+* میکروفیلتراسیون MF
+*     نانو فیلتراسیون NF
+*     اولترا فیلتراسیون UF
+*     اسمز معکوس RO
+The desalination process consists of RO separation units that remove the smallest possible contaminants including chlorides from sea and brine water, and water purification and disinfection units that remove any impurities (bacteria, viruses, etc.). The resulting system can be produced in any scale from small sizes for portable and emergency water desalination units producing about 2 cubic meters per day to a full-scale desalination plant providing fresh and purified water for a city.
+ارئه‌ی خدمات [سرویس تصفیه](https://b2n.ir/919823) آب در هفت روز هفته و بیست وچهار ساعت شبانه روز، سرعت عمل در سرویس‌دهی خدمات اشاره نمود.
+A major part of activities in Behta is focused on the development of new technologies for water purification. Behta has been working on novel water filters, including ultrafiltration and forward osmosis membrane that can output potable water with lower pressure requirements while producing small drain water. High quality ultrafiltration (UF) membrane developed by Behta is currently sold in Iran and is used in many systems ranging from home water purifier devices to industrial water filtration systems. Forward osmosis (FO) membrane is a relatively newer technology which Behta is the first and only manufacturer of this kind of water filter in Iran.
+[فیلتر شنی صنعتی](https://abpaksazan.com/sand-filter/)
+For more information, please visit abpaksazan water purification website: [آب پاکسازان](https://abpaksazan.com/)
